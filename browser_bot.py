@@ -48,27 +48,36 @@ def _find_clickable(page, tag, text, exact=False):
 
 
 def _type_prompt(page, text):
-    """Type into the contenteditable prompt box using Playwright's keyboard events."""
-    locator = page.locator('div[contenteditable="true"]').first
+    """Type into the prompt input using Playwright's keyboard events.
+    Handles both div[role="textbox"] and legacy contenteditable divs."""
+    
+    # Try to find the new role="textbox" element first
+    locator = page.locator('div[role="textbox"]').first
+    
+    # Fallback to contenteditable if role="textbox" not found
+    if page.evaluate("() => !document.querySelector('div[role=\"textbox\"]')"):
+        locator = page.locator('div[contenteditable="true"]').first
+    
+    locator.click()
     locator.focus()
     
-    # Select all and delete to clear existing text robustly
+    # Select all and clear
     is_mac = "Mac" in page.evaluate("navigator.platform")
     page.keyboard.press("Meta+A" if is_mac else "Control+A")
     page.keyboard.press("Backspace")
     page.wait_for_timeout(100)
     
-    # Use Playwright's insert_text which simulates a deep paste securely
-    page.keyboard.insert_text(text)
+    # Insert the text using JavaScript for better compatibility with React
+    page.evaluate(f"""(text) => {{
+        const el = document.querySelector('div[role="textbox"]') || document.querySelector('div[contenteditable="true"]');
+        if (el) {{
+            el.textContent = text;
+            el.dispatchEvent(new InputEvent('input', {{ inputType: 'insertText', data: text, bubbles: true }}));
+            el.dispatchEvent(new Event('change', {{ bubbles: true }}));
+        }}
+    }}""", text)
     
-    # Type a space and delete it to trigger React's event listeners
-    page.keyboard.press("Space")
-    page.wait_for_timeout(50)
-    page.keyboard.press("Backspace")
-    page.wait_for_timeout(50)
-    
-    # Blur the input
-    page.evaluate("() => { if(document.activeElement) document.activeElement.blur() }")
+    page.wait_for_timeout(100)
 
 
 def _wait_for_generation(page, timeout_s=120, gen_type="image"):
@@ -157,10 +166,10 @@ class BrowserBot:
         self.page.bring_to_front()
         time.sleep(5)
         
-        # Check for prompt input to confirm editor is ready
+        # Check for prompt input to confirm editor is ready (look for div[role="textbox"])
         for attempt in range(3):
             has_editor = self.page.evaluate(
-                '() => !!document.querySelector(\'div[contenteditable="true"]\')'
+                '() => !!document.querySelector(\'div[role="textbox"]\')'
             )
             if has_editor:
                 console.print("[green]Flow editor ready ✓[/green]")

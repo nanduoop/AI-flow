@@ -88,73 +88,35 @@ function findByText(tag, text) {
 // ── Find Prompt Input ────────────────────────────────────────
 
 function findCreateButton() {
-  // Primary: button whose text includes "arrow_forwardCreate" (Material icon + label)
-  const all = deepQuery("button").filter(isVisible);
-
-  // Prefer whichever is furthest down (the active prompt bar)
-  const withCreate = all.filter((b) => b.textContent.includes("arrow_forwardCreate") || b.textContent.trim() === "Create");
-  if (withCreate.length) {
-    return withCreate.reduce((best, b) =>
-      b.getBoundingClientRect().y > best.getBoundingClientRect().y ? b : best
-    );
-  }
-
-  // Fallback: rightmost small button near the bottom of the screen
-  return all
-    .filter((b) => {
-      const r = b.getBoundingClientRect();
-      return r.y > window.innerHeight * 0.65 && r.width < 80;
-    })
-    .reduce((best, b) => {
-      if (!best) return b;
-      return b.getBoundingClientRect().x > best.getBoundingClientRect().x ? b : best;
-    }, null);
+  // Find button with "arrow_forwardCreate" text (the submit/create button in current Flow UI)
+  const allButtons = deepQuery("button").filter(isVisible);
+  
+  const createBtn = allButtons.find((b) => 
+    b.textContent.includes("arrow_forwardCreate") || b.textContent.trim() === "Create"
+  );
+  
+  return createBtn || null;
 }
 
 function findPromptInput() {
-  const createBtn = findCreateButton();
-  if (!createBtn) return null;
-
-  const createRect = createBtn.getBoundingClientRect();
-
-  // Strategy 1: Click at a point left of the Create button to trigger focus
-  const targetX = Math.max(8, createRect.left - 180);
-  const targetY = createRect.top + createRect.height / 2;
-  const focusTarget = document.elementFromPoint(targetX, targetY);
-  if (focusTarget) {
-    realClick(focusTarget);
-    const active = document.activeElement;
-    if (active && active.matches('div[contenteditable="true"], textarea, input[type="text"]') && isVisible(active)) {
-      return active;
-    }
+  // Primary: div with role="textbox" - this is the new prompt input in current Flow UI
+  const promptDiv = document.querySelector('div[role="textbox"]');
+  if (promptDiv && isVisible(promptDiv)) {
+    return promptDiv;
   }
 
-  // Strategy 2: Walk up from Create button to find the prompt bar container
-  let node = createBtn.parentElement;
-  for (let i = 0; i < 12 && node; i++) {
-    const r = node.getBoundingClientRect();
-    if (r.width > window.innerWidth * 0.4 && r.height < 300 && r.bottom > window.innerHeight * 0.6) {
-      const ce = node.querySelector('div[contenteditable="true"]');
-      if (ce && isVisible(ce)) return ce;
-      const ta = node.querySelector("textarea");
-      if (ta && isVisible(ta) && !ta.readOnly) return ta;
-    }
-    node = node.parentElement;
+  // Fallback: Look for active contenteditable element
+  const active = document.activeElement;
+  if (active && active.matches('div[contenteditable="true"], textarea, input[type="text"]') && isVisible(active)) {
+    return active;
   }
 
-  // Strategy 3: Geometric nearest-to-Create
-  const candidates = deepQuery('div[contenteditable="true"], textarea')
+  // Last resort: Find any visible textbox-like element near bottom of page
+  const allTextboxes = deepQuery('div[role="textbox"], [contenteditable="true"], textarea')
     .filter(isVisible)
-    .filter((el) => el.getBoundingClientRect().bottom > window.innerHeight * 0.55);
+    .filter((el) => el.getBoundingClientRect().bottom > window.innerHeight * 0.5);
 
-  if (!candidates.length) return null;
-
-  return candidates.reduce((best, el) => {
-    const r = el.getBoundingClientRect();
-    const bR = best.getBoundingClientRect();
-    const dist = (r2) => Math.abs(createRect.left - r2.right) + Math.abs(createRect.bottom - r2.bottom);
-    return dist(r) < dist(bR) ? el : best;
-  });
+  return allTextboxes.length > 0 ? allTextboxes[0] : null;
 }
 
 // ── Type Prompt ──────────────────────────────────────────────
@@ -202,27 +164,36 @@ async function typePrompt(el, text) {
 
 /**
  * Fallback typing method using execCommand (for when CDP is unavailable).
+ * Works with both contenteditable divs and role="textbox" elements.
  */
 async function typePromptFallback(el, text) {
   el.focus();
+  realClick(el);
+  await sleep(100);
 
-  document.execCommand("selectAll", false, null);
-  document.execCommand("delete", false, null);
-  if (el.textContent.length > 0) {
+  // Clear existing text
+  if (el.getAttribute('role') === 'textbox') {
+    // For role="textbox" elements, use textContent directly
     el.textContent = "";
     el.dispatchEvent(new InputEvent("input", { inputType: "deleteContentBackward", bubbles: true }));
+    el.dispatchEvent(new Event("change", { bubbles: true }));
+  } else {
+    // For contenteditable divs, use execCommand
+    document.execCommand("selectAll", false, null);
+    document.execCommand("delete", false, null);
+    if (el.textContent.length > 0) {
+      el.textContent = "";
+      el.dispatchEvent(new InputEvent("input", { inputType: "deleteContentBackward", bubbles: true }));
+    }
   }
   await sleep(100);
 
-  for (const char of text) {
-    el.dispatchEvent(new KeyboardEvent("keydown",  { key: char, bubbles: true }));
-    document.execCommand("insertText", false, char);
-    el.dispatchEvent(new InputEvent("input", { inputType: "insertText", data: char, bubbles: true }));
-    el.dispatchEvent(new KeyboardEvent("keyup",    { key: char, bubbles: true }));
-    await new Promise((r) => setTimeout(r, 8 + Math.random() * 12));
-  }
-
+  // Type the text
+  el.textContent = text;
+  el.dispatchEvent(new InputEvent("input", { inputType: "insertText", data: text, bubbles: true }));
   el.dispatchEvent(new Event("change", { bubbles: true }));
+  await sleep(100);
+  
   el.blur();
 }
 
