@@ -1,0 +1,92 @@
+[
+  {
+    "tag": "BUTTON",
+    "text": "arrow_backGo Back",
+    "src": null,
+    "class": "sc-e8425ea6-0 gLXNUV sc-d3791a4f-0 sc-d3791a4f-4 sc-a5da9a24-2 ewQKQI eaSocK fGWuNr"
+  },
+  {
+    "tag": "BUTTON",
+    "text": "more_vertMore options",
+    "src": null,
+    "class": "sc-e8425ea6-0 gLXNUV sc-d3791a4f-0 sc-d3791a4f-4 sc-125d0471-1 ewQKQI eaSocK gnHuTc"
+  },
+  {
+    "tag": "BUTTON",
+    "text": "searchSearch",
+    "src": null,
+    "class": "sc-e8425ea6-0 gLXNUV sc-d3791a4f-0 sc-d3791a4f-4 sc-dad48fe3-2 ewQKQI eaSocK kepLeD"
+  },
+  {
+    "tag": "BUTTON",
+    "text": "filter_listSort & Filter",
+    "src": null,
+    "class": "sc-16c4830a-1 hxjMEo sc-e7a64add-0 sc-e7a64add-2 gdoOJp fUilPO sc-1bd7c214-8 CtwvK"
+  },
+  {
+    "tag": "BUTTON",
+    "text": "addAdd Media",
+    "src": null,
+    "class": "sc-e8425ea6-0 gLXNUV sc-d3791a4f-0 sc-d3791a4f-4 sc-b7448af5-1 ewQKQI eaSocK gfiMBs"
+  },
+  {
+    "tag": "BUTTON",
+    "text": "play_moviesScenebuilder",
+    "src": null,
+    "class": "sc-e8425ea6-0 gLXNUV sc-d3791a4f-0 sc-d3791a4f-4 sc-aefd33f6-2 ewQKQI eaSocK dsmMWe"
+  },
+  {
+    "tag": "BUTTON",
+    "text": "settings_2View Tile Grid Setti",
+    "src": null,
+    "class": "sc-e8425ea6-0 gLXNUV sc-d3791a4f-0 sc-d3791a4f-4 sc-44563c6c-4 ewQKQI eaSocK cZzUVK"
+  },
+  {
+    "tag": "BUTTON",
+    "text": "more_vertMore",
+    "src": null,
+    "class": "sc-e8425ea6-0 gLXNUV sc-d3791a4f-0 sc-d3791a4f-4 sc-10cb148f-1 ewQKQI eaSocK gLLLss"
+  },
+  {
+    "tag": "BUTTON",
+    "text": "PRO",
+    "src": null,
+    "class": "sc-e441891c-0 haxeur"
+  },
+  {
+    "tag": "IMG",
+    "text": "",
+    "src": "https://lh3.googleusercontent.com/a/ACg8ocL-rkVGJd",
+    "class": "sc-f803b119-0 lfWIQy sc-e441891c-2 kUiIRV"
+  },
+  {
+    "tag": "BUTTON",
+    "text": "dashboardnav_rail_all_media",
+    "src": null,
+    "class": "sc-e8425ea6-0 gLXNUV sc-d3791a4f-0 sc-d3791a4f-5 sc-e503ddc8-0 sc-e8f1d958-1 ewQKQI ewKJJz bxUKbN khcuJa"
+  },
+  {
+    "tag": "IMG",
+    "text": "",
+    "src": "https://labs.google/fx/pinhole/flower-placeholder.",
+    "class": "sc-f803b119-0 lfWIQy sc-827c8611-1 XQToA"
+  },
+  {
+    "tag": "BUTTON",
+    "text": "add_2Create",
+    "src": null,
+    "class": "sc-e8425ea6-0 gLXNUV sc-d3791a4f-0 sc-d3791a4f-4 sc-addd5871-0 ewQKQI eaSocK jQayrS"
+  },
+  {
+    "tag": "BUTTON",
+    "text": "\ud83c\udf4c Nano Banana 2crop_16_9x1",
+    "src": null,
+    "class": "sc-16c4830a-1 hxjMEo sc-e7a64add-0 sc-e7a64add-1 gdoOJp cqfBcP sc-67b77035-1 bgiflq"
+  },
+  {
+    "tag": "BUTTON",
+    "text": "arrow_forwardCreate",
+    "src": null,
+    "class": "sc-e8425ea6-0 gLXNUV sc-d3791a4f-0 sc-d3791a4f-4 sc-84e494b2-4 ewQKQI eaSocK lfiHxo"
+  }
+]

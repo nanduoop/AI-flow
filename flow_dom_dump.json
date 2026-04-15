@@ -1,0 +1,449 @@
+{
+  "buttons": [
+    {
+      "tag": "DIV",
+      "text": "dashboardnav_rail_all_media",
+      "aria": null,
+      "class": "sc-f0516914-0 drDkDz",
+      "x": 0,
+      "y": 0,
+      "width": 60,
+      "height": 841
+    },
+    {
+      "tag": "DIV",
+      "text": "Start creating or drop media",
+      "aria": null,
+      "class": "sc-827c8611-0 iIiKwV",
+      "x": 820.59375,
+      "y": 356.5,
+      "width": 278.8125,
+      "height": 128
+    },
+    {
+      "tag": "DIV",
+      "text": "Start creating or drop media",
+      "aria": null,
+      "class": "sc-827c8611-2 jYDNjV",
+      "x": 820.59375,
+      "y": 456.5,
+      "width": 278.8125,
+      "height": 28
+    },
+    {
+      "tag": "DIV",
+      "text": "Start",
+      "aria": null,
+      "class": "sc-5496b68c-1 jekiem",
+      "x": 679,
+      "y": 677,
+      "width": 50,
+      "height": 50
+    },
+    {
+      "tag": "SPAN",
+      "text": "Swap first and last frames",
+      "aria": null,
+      "class": "",
+      "x": 748.5,
+      "y": 701.5,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "tag": "DIV",
+      "text": "End",
+      "aria": null,
+      "class": "sc-5496b68c-1 jekiem",
+      "x": 769,
+      "y": 677,
+      "width": 50,
+      "height": 50
+    },
+    {
+      "tag": "BUTTON",
+      "text": "Videocrop_16_9x2",
+      "aria": null,
+      "class": "sc-16c4830a-1 hxjMEo sc-e7a64add-0 sc-e7a64add-1 gdoOJp cqfBcP sc-67b77035-1 bgiflq",
+      "x": 1124.84375,
+      "y": 766,
+      "width": 89.15625,
+      "height": 34
+    },
+    {
+      "tag": "BUTTON",
+      "text": "arrow_forwardCreate",
+      "aria": null,
+      "class": "sc-e8425ea6-0 gLXNUV sc-d3791a4f-0 sc-d3791a4f-4 sc-84e494b2-4 ewQKQI eaSocK lfiHxo",
+      "x": 1219,
+      "y": 767,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "tag": "SPAN",
+      "text": "Create",
+      "aria": null,
+      "class": "",
+      "x": 1234.5,
+      "y": 782.5,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "tag": "DIV",
+      "text": "imageImagevideocamVideo",
+      "aria": null,
+      "class": "sc-eb68e7f-0 ctfRON",
+      "x": 950,
+      "y": 530,
+      "width": 264,
+      "height": 34
+    },
+    {
+      "tag": "DIV",
+      "text": "imageImagevideocamVideo",
+      "aria": null,
+      "class": "sc-eb68e7f-1 boDrty",
+      "x": 950,
+      "y": 530,
+      "width": 264,
+      "height": 34
+    },
+    {
+      "tag": "BUTTON",
+      "text": "imageImage",
+      "aria": null,
+      "class": "sc-eb68e7f-2 HHZdv flow_tab_slider_trigger",
+      "x": 950,
+      "y": 530,
+      "width": 132,
+      "height": 34
+    },
+    {
+      "tag": "BUTTON",
+      "text": "videocamVideo",
+      "aria": null,
+      "class": "sc-eb68e7f-2 HHZdv flow_tab_slider_trigger",
+      "x": 1082,
+      "y": 530,
+      "width": 132,
+      "height": 34
+    },
+    {
+      "tag": "BUTTON",
+      "text": "crop_freeFrames",
+      "aria": null,
+      "class": "sc-eb68e7f-2 HHZdv flow_tab_slider_trigger",
+      "x": 950,
+      "y": 568,
+      "width": 132,
+      "height": 34
+    },
+    {
+      "tag": "BUTTON",
+      "text": "chrome_extensionIngredients",
+      "aria": null,
+      "class": "sc-eb68e7f-2 HHZdv flow_tab_slider_trigger",
+      "x": 1082,
+      "y": 568,
+      "width": 132,
+      "height": 34
+    },
+    {
+      "tag": "DIV",
+      "text": "crop_9_169:16crop_16_916:9",
+      "aria": null,
+      "class": "sc-eb68e7f-0 ctfRON",
+      "x": 950,
+      "y": 606,
+      "width": 264,
+      "height": 34
+    },
+    {
+      "tag": "DIV",
+      "text": "crop_9_169:16crop_16_916:9",
+      "aria": null,
+      "class": "sc-eb68e7f-1 boDrty",
+      "x": 950,
+      "y": 606,
+      "width": 264,
+      "height": 34
+    },
+    {
+      "tag": "BUTTON",
+      "text": "crop_9_169:16",
+      "aria": null,
+      "class": "sc-eb68e7f-2 dbuLJY flow_tab_slider_trigger",
+      "x": 950,
+      "y": 606,
+      "width": 132,
+      "height": 34
+    },
+    {
+      "tag": "BUTTON",
+      "text": "crop_16_916:9",
+      "aria": null,
+      "class": "sc-eb68e7f-2 dbuLJY flow_tab_slider_trigger",
+      "x": 1082,
+      "y": 606,
+      "width": 132,
+      "height": 34
+    },
+    {
+      "tag": "DIV",
+      "text": "x1x2x3x4",
+      "aria": null,
+      "class": "sc-eb68e7f-0 ctfRON",
+      "x": 950,
+      "y": 644,
+      "width": 264,
+      "height": 34
+    },
+    {
+      "tag": "DIV",
+      "text": "x1x2x3x4",
+      "aria": null,
+      "class": "sc-eb68e7f-1 boDrty",
+      "x": 950,
+      "y": 644,
+      "width": 264,
+      "height": 34
+    },
+    {
+      "tag": "BUTTON",
+      "text": "x1",
+      "aria": null,
+      "class": "sc-eb68e7f-2 bIRdbY flow_tab_slider_trigger",
+      "x": 950,
+      "y": 644,
+      "width": 66,
+      "height": 34
+    },
+    {
+      "tag": "BUTTON",
+      "text": "x2",
+      "aria": null,
+      "class": "sc-eb68e7f-2 bIRdbY flow_tab_slider_trigger",
+      "x": 1016,
+      "y": 644,
+      "width": 66,
+      "height": 34
+    },
+    {
+      "tag": "BUTTON",
+      "text": "x3",
+      "aria": null,
+      "class": "sc-eb68e7f-2 bIRdbY flow_tab_slider_trigger",
+      "x": 1082,
+      "y": 644,
+      "width": 66,
+      "height": 34
+    },
+    {
+      "tag": "BUTTON",
+      "text": "x4",
+      "aria": null,
+      "class": "sc-eb68e7f-2 bIRdbY flow_tab_slider_trigger",
+      "x": 1148,
+      "y": 644,
+      "width": 66,
+      "height": 34
+    },
+    {
+      "tag": "BUTTON",
+      "text": "Veo 3.1 - Fastarrow_drop_down",
+      "aria": null,
+      "class": "sc-16c4830a-1 hxjMEo sc-e7a64add-0 sc-e7a64add-1 gdoOJp cqfBcP sc-a0dcecfb-1 kSyLER",
+      "x": 950,
+      "y": 682,
+      "width": 264,
+      "height": 34
+    },
+    {
+      "tag": "DIV",
+      "text": "volume_upVeo 3.1 - Lite",
+      "aria": null,
+      "class": "sc-a0dcecfb-11 jyuvwA",
+      "x": 958,
+      "y": 544,
+      "width": 248,
+      "height": 40
+    },
+    {
+      "tag": "DIV",
+      "text": "volume_upVeo 3.1 - Lite",
+      "aria": null,
+      "class": "sc-a0dcecfb-4 hYZOSq",
+      "x": 958,
+      "y": 544,
+      "width": 248,
+      "height": 40
+    },
+    {
+      "tag": "BUTTON",
+      "text": "volume_upVeo 3.1 - Lite",
+      "aria": null,
+      "class": "sc-a0dcecfb-3 dPCJaL",
+      "x": 958,
+      "y": 544,
+      "width": 240,
+      "height": 40
+    },
+    {
+      "tag": "DIV",
+      "text": "Veo 3.1 - Lite",
+      "aria": null,
+      "class": "sc-a0dcecfb-7 eyoUey",
+      "x": 1010,
+      "y": 555,
+      "width": 71.578125,
+      "height": 18
+    },
+    {
+      "tag": "SPAN",
+      "text": "Veo 3.1 - Lite",
+      "aria": null,
+      "class": "sc-a0dcecfb-8 eKuNJk",
+      "x": 1010,
+      "y": 555,
+      "width": 71.578125,
+      "height": 16
+    },
+    {
+      "tag": "DIV",
+      "text": "volume_upVeo 3.1 - Fast",
+      "aria": null,
+      "class": "sc-a0dcecfb-11 jyuvwA",
+      "x": 958,
+      "y": 588,
+      "width": 248,
+      "height": 40
+    },
+    {
+      "tag": "DIV",
+      "text": "volume_upVeo 3.1 - Fast",
+      "aria": null,
+      "class": "sc-a0dcecfb-4 fRHOHg",
+      "x": 958,
+      "y": 588,
+      "width": 248,
+      "height": 40
+    },
+    {
+      "tag": "BUTTON",
+      "text": "volume_upVeo 3.1 - Fast",
+      "aria": null,
+      "class": "sc-a0dcecfb-3 dPCJaL",
+      "x": 958,
+      "y": 588,
+      "width": 240,
+      "height": 40
+    },
+    {
+      "tag": "DIV",
+      "text": "Veo 3.1 - Fast",
+      "aria": null,
+      "class": "sc-a0dcecfb-7 eyoUey",
+      "x": 1010,
+      "y": 599,
+      "width": 74.359375,
+      "height": 18
+    },
+    {
+      "tag": "SPAN",
+      "text": "Veo 3.1 - Fast",
+      "aria": null,
+      "class": "sc-a0dcecfb-8 eKuNJk",
+      "x": 1010,
+      "y": 599,
+      "width": 74.359375,
+      "height": 16
+    },
+    {
+      "tag": "DIV",
+      "text": "volume_upVeo 3.1 - Quality",
+      "aria": null,
+      "class": "sc-a0dcecfb-11 jyuvwA",
+      "x": 958,
+      "y": 632,
+      "width": 248,
+      "height": 40
+    },
+    {
+      "tag": "DIV",
+      "text": "volume_upVeo 3.1 - Quality",
+      "aria": null,
+      "class": "sc-a0dcecfb-4 hYZOSq",
+      "x": 958,
+      "y": 632,
+      "width": 248,
+      "height": 40
+    },
+    {
+      "tag": "BUTTON",
+      "text": "volume_upVeo 3.1 - Quality",
+      "aria": null,
+      "class": "sc-a0dcecfb-3 dPCJaL",
+      "x": 958,
+      "y": 632,
+      "width": 240,
+      "height": 40
+    },
+    {
+      "tag": "DIV",
+      "text": "Veo 3.1 - Quality",
+      "aria": null,
+      "class": "sc-a0dcecfb-7 eyoUey",
+      "x": 1010,
+      "y": 643,
+      "width": 91.09375,
+      "height": 18
+    },
+    {
+      "tag": "SPAN",
+      "text": "Veo 3.1 - Quality",
+      "aria": null,
+      "class": "sc-a0dcecfb-8 eKuNJk",
+      "x": 1010,
+      "y": 643,
+      "width": 91.09375,
+      "height": 16
+    }
+  ],
+  "inputs": [
+    {
+      "tag": "INPUT",
+      "placeholder": "none",
+      "contentEditable": null,
+      "class": "sc-68b42f2-2 gemGik",
+      "x": 76,
+      "y": 26
+    },
+    {
+      "tag": "INPUT",
+      "placeholder": "none",
+      "contentEditable": null,
+      "class": "sc-dad48fe3-3 gbiSQD",
+      "x": 737.21875,
+      "y": 19
+    },
+    {
+      "tag": "DIV",
+      "placeholder": "none",
+      "contentEditable": "true",
+      "class": "sc-cc6342e-0 iTYalL sc-84e494b2-5 gVobbe",
+      "x": 671,
+      "y": 735
+    },
+    {
+      "tag": "TEXTAREA",
+      "placeholder": "none",
+      "contentEditable": null,
+      "class": "g-recaptcha-response",
+      "x": 0,
+      "y": 0
+    }
+  ],
+  "svgs": []
+}

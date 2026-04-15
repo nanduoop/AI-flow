@@ -1,0 +1,98 @@
+[
+  {
+    "tag": "BUTTON",
+    "text": "arrow_backGo Back",
+    "aria": null,
+    "placeholder": null
+  },
+  {
+    "tag": "INPUT",
+    "text": "",
+    "aria": "Editable text",
+    "placeholder": null
+  },
+  {
+    "tag": "BUTTON",
+    "text": "more_vertMore options",
+    "aria": null,
+    "placeholder": null
+  },
+  {
+    "tag": "BUTTON",
+    "text": "searchSearch",
+    "aria": null,
+    "placeholder": null
+  },
+  {
+    "tag": "INPUT",
+    "text": "",
+    "aria": null,
+    "placeholder": null
+  },
+  {
+    "tag": "BUTTON",
+    "text": "filter_listSort & Filter",
+    "aria": null,
+    "placeholder": null
+  },
+  {
+    "tag": "BUTTON",
+    "text": "addAdd Media",
+    "aria": null,
+    "placeholder": null
+  },
+  {
+    "tag": "BUTTON",
+    "text": "play_moviesScenebuilder",
+    "aria": null,
+    "placeholder": null
+  },
+  {
+    "tag": "BUTTON",
+    "text": "settings_2View Tile Grid Setti",
+    "aria": null,
+    "placeholder": null
+  },
+  {
+    "tag": "BUTTON",
+    "text": "more_vertMore",
+    "aria": null,
+    "placeholder": null
+  },
+  {
+    "tag": "BUTTON",
+    "text": "PRO",
+    "aria": null,
+    "placeholder": null
+  },
+  {
+    "tag": "BUTTON",
+    "text": "dashboardnav_rail_all_media",
+    "aria": null,
+    "placeholder": null
+  },
+  {
+    "tag": "BUTTON",
+    "text": "swap_horizSwap first and last",
+    "aria": null,
+    "placeholder": null
+  },
+  {
+    "tag": "DIV",
+    "text": "",
+    "aria": null,
+    "placeholder": null
+  },
+  {
+    "tag": "BUTTON",
+    "text": "Videocrop_16_9x1",
+    "aria": null,
+    "placeholder": null
+  },
+  {
+    "tag": "BUTTON",
+    "text": "arrow_forwardCreate",
+    "aria": null,
+    "placeholder": null
+  }
+]
